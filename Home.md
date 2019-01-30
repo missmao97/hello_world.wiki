@@ -1,3 +1,5 @@
+[百度一下](www.baidu.com)
+
 # Welcome to the hello_world wiki!
 
 ## Introduction
