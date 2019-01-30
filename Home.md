@@ -1,4 +1,4 @@
-[百度一下](www.baidu.com)
+[新一页](https://github.com/missmao97/hello_world/wiki/a-new-page)
 
 # Welcome to the hello_world wiki!
 
